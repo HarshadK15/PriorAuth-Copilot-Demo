@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Case review · PriorAuth Copilot</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="review.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <svg width="33" height="33" viewBox="0 0 36 36" aria-hidden="true">
+        <rect x="1" y="1" width="34" height="34" rx="10" fill="#69e1cb"/>
+        <path d="M8 18h6l3-9 4 18 3-9h4" stroke="#102e3f" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+      </svg>
+      <strong>PriorAuth Copilot</strong>
+      <a href="https://github.com/HarshadK15/PriorAuth-Copilot-Demo">View code ↗</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="intro"><h1>Case review</h1><span class="pill">Synthetic data</span></div>
+    <p class="muted"><a href="./">Return to guided chat</a> or explore a saved review. Switch charts to see which findings change, then select a requirement to inspect its evidence.</p>
+    <noscript>Enable JavaScript to compare the saved reviews.</noscript>
+    <p id="loading" role="status">Loading cases…</p>
+    <div id="app" hidden>
+      <div class="filters">
+        <label>Service<select id="service"></select></label>
+        <label>Example chart<select id="chart"></select></label>
+        <div class="policy"><span>Policy snapshot</span><a id="source" target="_blank" rel="noopener noreferrer"></a><small id="revision"></small></div>
+      </div>
+      <div class="summary" role="status">
+        <span class="marker" id="marker" aria-hidden="true"></span>
+        <div><strong id="result"></strong><p id="next"></p></div>
+      </div>
+      <div class="workspace">
+        <section aria-labelledby="checklist">
+          <div class="row"><h2 id="checklist">Documentation checklist</h2><span id="count"></span></div>
+          <div id="items"></div>
+        </section>
+        <section aria-labelledby="evidence" id="panel" aria-live="polite">
+          <div class="row"><h2 id="evidence">Evidence</h2><span id="status"></span></div>
+          <h3 id="criterion"></h3>
+          <h4>Chart evidence</h4>
+          <div id="quotes"></div>
+          <div id="gap"></div>
+          <h4>Policy summary</h4>
+          <p id="policy"></p>
+          <small id="locator"></small>
+        </section>
+      </div>
+      <footer>
+        <strong id="scope"></strong>
+        <p>These offline results cover selected documentation checks only. They do not establish coverage or provide clinical advice.
+        <a href="https://github.com/HarshadK15/PriorAuth-Copilot-Demo#run-locally">Run locally</a> to try case chat and staff review.</p>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>

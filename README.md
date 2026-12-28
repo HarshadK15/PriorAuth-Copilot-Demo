@@ -1,18 +1,26 @@
 # PriorAuth Copilot
 
-[Open the interactive demo](https://harshadk15.github.io/PriorAuth-Copilot-Demo/) · [Review engine](src/priorauth/review.py) · [Tests](tests/test_review.py)
+[Open the interactive demo](https://harshadk15.github.io/PriorAuth-Copilot-Demo/) · [Browser graph](web/review.js) · [Python graph](src/priorauth/review.py) · [Tests](tests/test_review.py)
 
 PriorAuth Copilot helps a coordinator check a chart against selected payer documentation requirements. Each finding pairs a policy summary with the chart language behind it. Missing evidence stops the draft. A complete checklist pauses for staff review.
 
-The browser demo lets you compare **12 synthetic charts across four services**. It displays saved results from the offline Python workflow. Visitors need no account, API key or patient data. The full Streamlit app runs locally.
+The browser demo lets you compare **12 synthetic charts across four services**. Type a guided question or choose a prompt. LangGraph runs in the browser with no account, server-side inference or API key. The local Streamlit app offers an optional model-assisted mode.
 
 ## Try three knee charts
 
-1. Start with **Missing radiographic grade**. The imaging check appears first. There is no matching sentence to cite.
-2. Choose **Grade 2 documented**. The chart contains evidence, but the grade falls below the threshold for this example. Inspect the quote and the policy summary.
-3. Choose **Complete chart**. All four selected checks pass. The workflow waits for staff review.
+1. Start with **Missing radiographic grade**. Choose **Review this chart**, then ask **What’s missing?** The imaging check appears first. There is no matching sentence to cite.
+2. Choose **Grade 2 documented**. The chart contains evidence, but the grade falls below the threshold for this example. Choose **Simulate a failure** to see the evidence step retry. Inspect the quote and the policy summary.
+3. Choose **Complete chart**. All four selected checks pass. Choose **Show the draft**. The workflow waits for a decision. Only the staff buttons can release the synthetic download.
 
 Also try lumbar spine MRI, a sleep study or bariatric surgery. Each service has a complete chart, a missing detail and a documented finding that falls short.
+
+## Public chat
+
+The [browser implementation](web/review.js) uses LangGraph.js with a fresh in-memory checkpoint per run. It ranks the policy sections at runtime using precomputed query and section vectors, extracts sentences, checks the selected criteria and pauses before the staff decision. A failed extraction can retry once. The browser and Python workflows share policy summaries, synthetic charts and rules. [Parity tests](web/review.test.js) compare all 12 outcomes, evidence quotes and policy references.
+
+[Guided chat](web/chat.js) recognizes specific questions. Try **Show evidence** after selecting a checklist item or **What does the policy say?** for that item. An unsupported request gets a scope reminder. The app displays only recognized question labels. It does not send chat text to a server or save conversations to storage. GitHub Pages handles ordinary page requests. Reset, switch charts or reload to clear the review. A downloaded file stays on your device.
+
+The staff controls demonstrate workflow behavior with synthetic data. This client-side demo provides no identity verification or production authorization boundary. [Saved examples](https://harshadk15.github.io/PriorAuth-Copilot-Demo/walkthrough.html) remain available separately.
 
 ## Run locally
 
@@ -56,7 +64,19 @@ uv run python tools/build_demo.py --check
 
 The [15-question set](evals/questions.json) exercises direct, paraphrased, compound and unsupported queries. The offline retriever found every expected passage on **10/10** answerable questions. It withheld passages on **2/5** unsupported questions. The other three surfaced related text that did not answer the question. These results measure retrieval on a small authored set. They do not measure model accuracy or clinical performance.
 
-[Rebuild the browser snapshot](tools/build_demo.py) with `uv run python tools/build_demo.py`. The script uses the offline workflow in a temporary directory and exports the selected findings and synthetic evidence.
+### Build the browser demo
+
+Use Node.js 24 and npm. The [input generator](tools/build_demo.py) checks every chart through the synthetic loader and builds the local search index. It also runs the offline Python workflow to produce an independent reference snapshot used by the tests and saved examples.
+
+```sh
+uv run python tools/build_demo.py
+npm ci --ignore-scripts
+npm test
+npm run build
+uv run python -m http.server 8000 --bind 127.0.0.1 --directory docs
+```
+
+Open [localhost](http://127.0.0.1:8000/). GitHub Pages serves the checked-in `docs` directory. Rebuild and test before publishing changes. Review [third-party notices](docs/THIRD-PARTY-NOTICES.txt) when updating dependencies.
 
 ## Scope
 

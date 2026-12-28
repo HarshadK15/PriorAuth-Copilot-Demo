@@ -1,12 +1,14 @@
-"""Build the read-only walkthrough from offline, synthetic case reviews."""
+"""Build the browser inputs and the independent offline reference snapshot."""
 
 import argparse
 import json
+import re
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
 from priorauth.audit import AuditLog
 from priorauth.config import Settings
+from priorauth.data import load_case
 from priorauth.llm import FakeProvider, LLMGateway
 from priorauth.privacy import scan
 from priorauth.review import CaseReview
@@ -14,7 +16,73 @@ from priorauth.review import CaseReview
 OUTPUT = Path(__file__).resolve().parents[1] / "docs" / "cases.json"
 
 
-def build(directory: Path) -> str:
+INPUTS = OUTPUT.parents[1] / "web" / "inputs.json"
+
+
+def sparse(gateway: LLMGateway, text: str) -> dict[int, float]:
+    return {i: v for i, v in enumerate(gateway.embed([text])[0]) if v}
+
+
+def browser_inputs(review: CaseReview) -> str:
+    """Package registered synthetic notes and a small local search index, with no verdicts."""
+    charts = []
+    policies = {}
+    for case_id, entry in review.cases.items():
+        case = load_case(entry.path)
+        pathway = entry.pathway
+        doc = pathway.document
+        if case_id != case.case_id or case.service != doc.service:
+            raise ValueError("Chart and service do not match")
+        if any(scan(n.note_id) or scan(n.text) for n in case.notes):
+            raise ValueError("Possible identifier in chart")
+        charts.append(
+            {
+                "id": case_id,
+                "label": entry.label,
+                "service": case.service,
+                "synthetic": True,
+                "policy": doc.policy_id,
+                "notes": [n.model_dump() for n in case.notes],
+            }
+        )
+        if doc.policy_id in policies:
+            continue
+        questions = {q.id: q.question for q in doc.presets}
+        queries = []
+        for section, preset in pathway.sources.items():
+            question = questions[preset]
+            terms = sorted(set(re.findall(r"[a-z0-9]+", question.lower())))
+            if set(terms) & doc.outside_excerpt_scope:
+                raise ValueError("Preset outside policy scope")
+            queries.append(
+                {
+                    "section": section,
+                    "terms": terms,
+                    "vector": sparse(review.gateway, question),
+                }
+            )
+        policies[doc.policy_id] = {
+            "id": doc.policy_id,
+            "revision": str(doc.revision),
+            "service": doc.service,
+            "url": str(doc.source_url),
+            "rules": pathway.rules.model_dump(exclude={"cases"}),
+            "queries": queries,
+            "sections": [
+                {
+                    "id": s.id,
+                    "locator": s.locator,
+                    "text": s.text,
+                    "terms": s.search_terms.split(),
+                    "vector": sparse(review.gateway, "\n".join([s.search_terms] * 3 + [s.text])),
+                }
+                for s in doc.sections
+            ],
+        }
+    return json.dumps({"charts": charts, "policies": policies}, indent=2, ensure_ascii=False) + "\n"
+
+
+def build(directory: Path) -> tuple[str, str]:
     gateway = LLMGateway(
         FakeProvider(),
         Settings(_env_file=None, llm_provider="fake"),
@@ -64,7 +132,7 @@ def build(directory: Path) -> str:
                 "items": items,
             }
         )
-    return json.dumps(cases, indent=2, ensure_ascii=False) + "\n"
+    return json.dumps(cases, indent=2, ensure_ascii=False) + "\n", browser_inputs(review)
 
 
 def main() -> None:
@@ -72,12 +140,13 @@ def main() -> None:
     parser.add_argument("--check", action="store_true", help="Verify the published snapshot")
     args = parser.parse_args()
     with TemporaryDirectory() as directory:
-        snapshot = build(Path(directory))
+        snapshot, inputs = build(Path(directory))
     if args.check:
-        if OUTPUT.read_text() != snapshot:
+        if OUTPUT.read_text() != snapshot or INPUTS.read_text() != inputs:
             raise SystemExit("Walkthrough is out of date")
     else:
         OUTPUT.write_text(snapshot)
+        INPUTS.write_text(inputs)
     print(f"Validated {len(json.loads(snapshot))} offline reviews")
 
 

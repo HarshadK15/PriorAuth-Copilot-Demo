@@ -1,0 +1,111 @@
+* {box-sizing:border-box}
+[hidden] {display:none!important}
+:root {
+  --ink:#162f42; --muted:#4d6479; --line:#d8e3ea; --teal:#006b62; --mint:#e1f6f1;
+  --warn:#8d410a; --cream:#fff3df;
+  font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  background:#f4f8fb; color:var(--ink);
+}
+body,h1,h2,h3,p,blockquote {margin:0}
+a {color:var(--teal); font-weight:600; text-underline-offset:3px}
+.wrap {width:min(1140px,94%); margin:auto}
+header {background:#122c40; color:white}
+.bar,.intro,.top,.turn,.actions,#suggest,form,nav {display:flex; align-items:center; gap:12px}
+.bar {height:64px; font-size:19px; letter-spacing:-.4px}
+nav {margin-left:auto; gap:26px}
+nav a {color:white; font-size:14px; letter-spacing:0; text-decoration:none}
+nav a:hover {text-decoration:underline}
+.intro {margin:20px 0 15px}
+h1 {font-size:clamp(23px,3.1vw,32px); line-height:1.3; letter-spacing:-1px}
+.badge,#phase {padding:4px 10px; font-size:13px; font-weight:650; border-radius:20px; background:var(--mint); color:var(--teal)}
+#phase[data-kind="warn"] {color:var(--warn); background:var(--cream)}
+#phase[data-kind="neutral"] {color:var(--muted); background:#edf2f7}
+button,select,input {font:inherit; color:inherit}
+button,select,summary {cursor:pointer}
+button {border:1px solid #afc9ca; border-radius:20px; background:white; color:var(--teal); padding:8px 13px; font-size:14px; font-weight:600; line-height:1.35}
+button:hover {background:#ecf8f6; border-color:var(--teal)}
+button:disabled {cursor:wait; opacity:.65}
+button.primary,.send {background:var(--teal); color:white; border-color:var(--teal)}
+button.primary:hover,.send:hover {background:#004b47}
+.link {border:none; margin-left:auto; background:transparent; padding:8px; white-space:nowrap}
+:focus-visible {outline:3px solid #2d71c5; outline-offset:3px}
+small,footer {color:var(--muted); font-size:13px}
+.filters,section {background:white; border:1px solid var(--line); border-radius:16px; box-shadow:0 3px 8px #152f4205}
+.filters {display:grid; grid-template-columns:1fr 1fr auto; gap:24px; margin-bottom:16px; padding:16px 22px; align-items:center}
+label,.policy span {font-size:14px; font-weight:650}
+select {display:block; width:100%; margin-top:5px; padding:10px; border-radius:8px; border:1px solid #9eaebe; background:white; font-size:16px; font-weight:400; text-overflow:ellipsis}
+.policy {border-left:1px solid var(--line); padding:0 12px 0 24px}
+.policy a,small {display:block}
+.grid {display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.06fr); gap:16px; align-items:start}
+section {min-width:0; overflow-wrap:anywhere}
+.top {padding:15px 20px; border-bottom:1px solid var(--line); justify-content:space-between; flex-wrap:wrap}
+h2 {font-size:20px; letter-spacing:-.4px}
+h3 {font-size:16px}
+.local {font-size:13px; font-weight:550; color:var(--teal)}
+.local:before {content:""; display:inline-block; background:#139781; width:8px; height:8px; border-radius:50%; margin-right:6px}
+.chat {position:sticky; top:12px}
+#turns {height:clamp(246px,34vh,440px); overflow:auto; padding:17px 18px; scroll-padding:10px}
+.turn {align-items:flex-start; margin-bottom:12px; gap:9px}
+.turn:last-child {margin-bottom:0}
+.turn p {max-width:91%; white-space:pre-line; font-size:15px; padding:11px 14px; border-radius:3px 15px 15px; background:#eff4f8}
+.turn b {color:var(--teal); font-size:12px; letter-spacing:.3px; display:block; margin-bottom:3px}
+.user {justify-content:flex-end}
+.user p {color:#084e49; background:var(--mint); border-radius:15px 3px 15px 15px}
+.composer {padding:14px 18px 15px; border-top:1px solid var(--line)}
+#suggest,.actions {flex-wrap:wrap; gap:7px}
+form {margin:12px 0 6px; padding:5px; border:1px solid #8ba6b1; border-radius:12px}
+form:focus-within {box-shadow:0 0 0 2px var(--teal)}
+input {border:0; outline:0!important; background:transparent; padding:6px; width:100%; min-width:0}
+input::placeholder {color:#50667a}
+.send {display:grid; place-items:center; border-radius:9px; width:40px; height:40px; padding:0; flex:none}
+.body {padding:16px 20px; font-size:15px}
+#summary {margin-bottom:12px; color:var(--muted)}
+#summary strong {display:block; color:var(--ink); font-size:16px}
+details {border-top:1px solid var(--line)}
+summary {font-weight:600; padding:12px 0; color:var(--teal)}
+#items details {border:1px solid var(--line); border-radius:10px; margin-bottom:10px; padding:0 13px}
+#items summary {color:var(--ink); line-height:1.4}
+#items details[open] {border-color:#84bcb4}
+#items summary small {margin:4px 0 0 17px; color:var(--teal)}
+#items summary small.gap {color:var(--warn)}
+#items p,blockquote,#records p {margin-bottom:12px}
+#records p {padding:11px 14px; background:#f5f8fa; border-radius:9px}
+#records b,.label {display:block; font-size:12px; font-weight:650; letter-spacing:.7px; text-transform:uppercase; margin:0 0 5px; color:var(--muted)}
+blockquote,.notice {padding:10px 13px; background:#f0f8f7; border-left:3px solid var(--teal)}
+.notice {background:var(--cream); border-color:#da8727; color:#703505}
+#items small.locator {margin:-3px 0 14px}
+#staff {background:#f0faf7; padding:15px; border:1px solid #9accc5; border-radius:10px; margin-bottom:14px}
+#staff p {margin:6px 0 12px}
+#staff li {margin:10px 0}
+#staff ol,#steps {padding-left:20px}
+#staff button {border-radius:9px}
+#steps {margin:0 0 10px}
+footer {padding:18px 3px 28px}
+@media(max-width:920px){
+  .filters {grid-template-columns:1fr 1fr; gap:12px; padding:14px}
+  .policy {grid-column:1/-1; display:flex; align-items:center; flex-wrap:wrap; gap:10px; border:0; padding:0}
+  .grid {grid-template-columns:minmax(0,1fr)}
+  .chat {position:static}
+  #turns {height:240px}
+}
+@media(max-width:620px){
+  .filters {grid-template-columns:minmax(0,1fr); margin-bottom:12px}
+  .bar {height:55px; font-size:16px; gap:8px}
+  nav a:first-child {display:none}
+  .intro {margin:15px 0; gap:7px}
+  .badge {font-size:11px; padding:4px 7px}
+  .top,.body,.composer,#turns {padding:13px}
+  .top {gap:6px}
+  h2 {font-size:18px}
+  button {min-height:41px}
+  #turns {height:216px}
+  #suggest button {font-size:13px; padding:7px 11px}
+  .link {padding:3px}
+}
+
+#trace {border-top:0; margin-bottom:12px; background:#f4f8fb; border-radius:9px; padding:0 12px}
+#trace summary {font-size:14px; padding:9px 0}
+#steps {font-size:13px; display:flex; flex-wrap:wrap; padding:0 0 10px; list-style:none; gap:6px 14px; color:var(--muted)}
+#steps li::before {content:"✓ "; color:var(--teal)}
+#steps li.interrupted::before {content:"↻ "; color:var(--warn)}
+#staff {scroll-margin-top:12px}

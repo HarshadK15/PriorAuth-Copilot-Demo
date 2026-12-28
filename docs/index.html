@@ -4,58 +4,61 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
-  <title>Case review · PriorAuth Copilot</title>
-  <link rel="stylesheet" href="style.css">
-  <script defer src="review.js"></script>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <title>Case chat · PriorAuth Copilot</title>
+  <link rel="stylesheet" href="chat.css">
+  <script defer src="agent.js"></script>
 </head>
 <body>
   <header>
     <div class="wrap bar">
-      <svg width="33" height="33" viewBox="0 0 36 36" aria-hidden="true">
+      <svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true">
         <rect x="1" y="1" width="34" height="34" rx="10" fill="#69e1cb"/>
         <path d="M8 18h6l3-9 4 18 3-9h4" stroke="#102e3f" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
       </svg>
       <strong>PriorAuth Copilot</strong>
-      <a href="https://github.com/HarshadK15/PriorAuth-Copilot-Demo">View code ↗</a>
+      <nav><a href="walkthrough.html">Saved examples</a><a href="https://github.com/HarshadK15/PriorAuth-Copilot-Demo">View code ↗</a></nav>
     </div>
   </header>
   <main class="wrap">
-    <div class="intro"><h1>Case review</h1><span class="pill">Synthetic data</span></div>
-    <p class="muted">Explore a saved review. Switch charts to see which findings change, then select a requirement to inspect its evidence.</p>
-    <noscript>Enable JavaScript to compare the saved reviews.</noscript>
-    <p id="loading" role="status">Loading cases…</p>
+    <div class="intro"><h1>Case workspace</h1><span class="badge">Synthetic demo</span>
+      <button id="reset" type="button" class="link">↺ Reset</button></div>
+    <div id="loading">Starting the local workflow… <a href="walkthrough.html">Open saved examples</a></div>
     <div id="app" hidden>
       <div class="filters">
         <label>Service<select id="service"></select></label>
         <label>Example chart<select id="chart"></select></label>
         <div class="policy"><span>Policy snapshot</span><a id="source" target="_blank" rel="noopener noreferrer"></a><small id="revision"></small></div>
       </div>
-      <div class="summary" role="status">
-        <span class="marker" id="marker" aria-hidden="true"></span>
-        <div><strong id="result"></strong><p id="next"></p></div>
-      </div>
-      <div class="workspace">
-        <section aria-labelledby="checklist">
-          <div class="row"><h2 id="checklist">Documentation checklist</h2><span id="count"></span></div>
-          <div id="items"></div>
+      <div class="grid">
+        <section class="chat" aria-label="Guided chat">
+          <div class="top"><h2>Case chat</h2><span class="local">Runs in this tab</span></div>
+          <div id="turns" role="log" aria-label="Conversation" aria-live="polite"></div>
+          <div class="composer">
+            <div id="suggest" aria-label="Suggested questions"></div>
+            <form id="compose" autocomplete="off">
+              <input id="query" placeholder="Ask about this chart…" maxlength="160" aria-label="Ask about this chart" autocapitalize="off" autocomplete="off" spellcheck="false" required>
+              <button class="send" type="submit" aria-label="Send question">
+                <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+                  <path d="M10 17V3M4 9l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+            </form>
+            <small>Guided questions only. Leave out personal or patient details.</small>
+          </div>
         </section>
-        <section aria-labelledby="evidence" id="panel" aria-live="polite">
-          <div class="row"><h2 id="evidence">Evidence</h2><span id="status"></span></div>
-          <h3 id="criterion"></h3>
-          <h4>Chart evidence</h4>
-          <div id="quotes"></div>
-          <div id="gap"></div>
-          <h4>Policy summary</h4>
-          <p id="policy"></p>
-          <small id="locator"></small>
+        <section id="workspace" aria-label="Case details">
+          <div class="top"><h2 id="heading">Chart preview</h2><span id="phase" role="status"></span></div>
+          <div class="body">
+            <div id="staff" hidden></div>
+            <div id="summary"></div>
+            <details id="trace" hidden><summary>Workflow steps</summary><ol id="steps"></ol></details>
+            <div id="items"></div>
+            <details id="notes"><summary>Chart notes</summary><div id="records"></div></details>
+          </div>
         </section>
       </div>
-      <footer>
-        <strong id="scope"></strong>
-        <p>These offline results cover selected documentation checks only. They do not establish coverage or provide clinical advice.
-        <a href="https://github.com/HarshadK15/PriorAuth-Copilot-Demo#run-locally">Run locally</a> to try case chat and staff review.</p>
-      </footer>
+      <footer>LangGraph runs these selected documentation checks in your browser. It uses synthetic charts only, makes no coverage decisions and sends nothing to a payer or model. <a href="walkthrough.html">View saved examples</a> · <a href="THIRD-PARTY-NOTICES.txt">Licenses</a></footer>
     </div>
   </main>
 </body>

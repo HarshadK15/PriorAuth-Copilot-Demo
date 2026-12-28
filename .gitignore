@@ -20,3 +20,6 @@ var/
 *.log
 *.db
 *.crt
+node_modules/
+!docs/agent.js.LEGAL.txt
+!docs/THIRD-PARTY-NOTICES.txt

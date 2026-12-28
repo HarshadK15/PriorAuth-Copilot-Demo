@@ -1,0 +1,1448 @@
+{
+  "charts": [
+    {
+      "id": "review-sleep-ready",
+      "label": "Complete chart",
+      "service": "Polysomnography (sleep study)",
+      "synthetic": true,
+      "policy": "AETNA-0004",
+      "notes": [
+        {
+          "note_id": "note-1",
+          "text": "The adult patient reports loud snoring and witnessed breathing pauses."
+        },
+        {
+          "note_id": "note-2",
+          "text": "A comprehensive sleep evaluation was completed and follow-up was arranged."
+        },
+        {
+          "note_id": "note-3",
+          "text": "The portable sleep test was technically inadequate."
+        }
+      ]
+    },
+    {
+      "id": "review-sleep-no-follow-up",
+      "label": "Follow-up plan missing",
+      "service": "Polysomnography (sleep study)",
+      "synthetic": true,
+      "policy": "AETNA-0004",
+      "notes": [
+        {
+          "note_id": "note-1",
+          "text": "The adult patient reports loud snoring and witnessed breathing pauses."
+        },
+        {
+          "note_id": "note-2",
+          "text": "A comprehensive sleep evaluation was completed. Follow-up arrangements are unclear in the chart."
+        },
+        {
+          "note_id": "note-3",
+          "text": "The portable sleep test was negative."
+        }
+      ]
+    },
+    {
+      "id": "review-sleep-positive-portable",
+      "label": "Positive portable test",
+      "service": "Polysomnography (sleep study)",
+      "synthetic": true,
+      "policy": "AETNA-0004",
+      "notes": [
+        {
+          "note_id": "note-1",
+          "text": "The adult patient reports loud snoring and witnessed breathing pauses."
+        },
+        {
+          "note_id": "note-2",
+          "text": "A comprehensive sleep evaluation was completed and follow-up was arranged."
+        },
+        {
+          "note_id": "note-3",
+          "text": "The portable sleep test was positive and technically adequate."
+        }
+      ]
+    },
+    {
+      "id": "review-bariatric-ready",
+      "label": "Complete chart",
+      "service": "Bariatric surgery",
+      "synthetic": true,
+      "policy": "AETNA-0157",
+      "notes": [
+        {
+          "note_id": "note-1",
+          "text": "Program records verify adherence across 14 sessions on separate dates."
+        },
+        {
+          "note_id": "note-2",
+          "text": "The final program session occurred within two years before the planned surgery."
+        },
+        {
+          "note_id": "note-3",
+          "text": "The program record documents nutrition, physical activity, and behavior change."
+        }
+      ]
+    },
+    {
+      "id": "review-bariatric-missing-components",
+      "label": "Program components incomplete",
+      "service": "Bariatric surgery",
+      "synthetic": true,
+      "policy": "AETNA-0157",
+      "notes": [
+        {
+          "note_id": "note-1",
+          "text": "Program records verify adherence across 12 sessions on separate dates."
+        },
+        {
+          "note_id": "note-2",
+          "text": "The final program session occurred within two years before the planned surgery."
+        },
+        {
+          "note_id": "note-3",
+          "text": "Nutrition and physical activity are documented. The records do not describe the behavior change component."
+        }
+      ]
+    },
+    {
+      "id": "review-bariatric-short-program",
+      "label": "Ten sessions documented",
+      "service": "Bariatric surgery",
+      "synthetic": true,
+      "policy": "AETNA-0157",
+      "notes": [
+        {
+          "note_id": "note-1",
+          "text": "Program records verify adherence across 10 sessions on separate dates."
+        },
+        {
+          "note_id": "note-2",
+          "text": "The final program session occurred within two years before the planned surgery."
+        },
+        {
+          "note_id": "note-3",
+          "text": "The program record documents nutrition, physical activity, and behavior change."
+        }
+      ]
+    },
+    {
+      "id": "review-ready",
+      "label": "Complete chart",
+      "service": "Lumbar spine MRI",
+      "synthetic": true,
+      "policy": "AETNA-0236",
+      "notes": [
+        {
+          "note_id": "note-1",
+          "text": "Persistent low back pain with right L5 radicular symptoms. Exam shows an objective motor deficit in the right L5 distribution."
+        },
+        {
+          "note_id": "note-2",
+          "text": "Completed 8 weeks of conservative treatment without improvement."
+        }
+      ]
+    },
+    {
+      "id": "review-incomplete",
+      "label": "Incomplete chart",
+      "service": "Lumbar spine MRI",
+      "synthetic": true,
+      "policy": "AETNA-0236",
+      "notes": [
+        {
+          "note_id": "note-1",
+          "text": "Persistent low back pain with right L5 radicular symptoms. Exam details are unavailable."
+        },
+        {
+          "note_id": "note-2",
+          "text": "Conservative treatment is mentioned without a duration or outcome."
+        }
+      ]
+    },
+    {
+      "id": "review-short-trial",
+      "label": "Short treatment history",
+      "service": "Lumbar spine MRI",
+      "synthetic": true,
+      "policy": "AETNA-0236",
+      "notes": [
+        {
+          "note_id": "note-1",
+          "text": "Persistent low back pain with right L5 radicular symptoms. Exam shows an objective motor deficit in the right L5 distribution."
+        },
+        {
+          "note_id": "note-2",
+          "text": "Completed 3 weeks of conservative treatment without improvement."
+        }
+      ]
+    },
+    {
+      "id": "review-knee-ready",
+      "label": "Complete chart",
+      "service": "Total knee arthroplasty",
+      "synthetic": true,
+      "policy": "AETNA-0660",
+      "notes": [
+        {
+          "note_id": "note-1",
+          "text": "Knee osteoarthritis pain limits walking and stair climbing during daily activities. Knee exam documents reduced range of motion and crepitus."
+        },
+        {
+          "note_id": "note-2",
+          "text": "Other reasonable sources of knee pain were ruled out."
+        },
+        {
+          "note_id": "note-3",
+          "text": "Knee radiographs document Kellgren-Lawrence grade 3 osteoarthritis."
+        }
+      ]
+    },
+    {
+      "id": "review-knee-missing-grade",
+      "label": "Missing radiographic grade",
+      "service": "Total knee arthroplasty",
+      "synthetic": true,
+      "policy": "AETNA-0660",
+      "notes": [
+        {
+          "note_id": "note-1",
+          "text": "Knee osteoarthritis pain limits walking and stair climbing during daily activities. Knee exam documents reduced range of motion and crepitus."
+        },
+        {
+          "note_id": "note-2",
+          "text": "Other reasonable sources of knee pain were ruled out."
+        },
+        {
+          "note_id": "note-3",
+          "text": "The radiology report describes knee osteoarthritis without a recorded grade."
+        }
+      ]
+    },
+    {
+      "id": "review-knee-grade-two",
+      "label": "Grade 2 documented",
+      "service": "Total knee arthroplasty",
+      "synthetic": true,
+      "policy": "AETNA-0660",
+      "notes": [
+        {
+          "note_id": "note-1",
+          "text": "Knee osteoarthritis pain limits walking and stair climbing during daily activities. Knee exam documents reduced range of motion and crepitus."
+        },
+        {
+          "note_id": "note-2",
+          "text": "Other reasonable sources of knee pain were ruled out."
+        },
+        {
+          "note_id": "note-3",
+          "text": "Knee radiographs document Kellgren-Lawrence grade 2 osteoarthritis."
+        }
+      ]
+    }
+  ],
+  "policies": {
+    "AETNA-0004": {
+      "id": "AETNA-0004",
+      "revision": "2026-10-06",
+      "service": "Polysomnography (sleep study)",
+      "url": "https://www.aetna.com/cpb/medical/data/1_99/0004.html",
+      "rules": {
+        "policy_id": "AETNA-0004",
+        "review_marker": "2026-10-06",
+        "preset_id": "attended",
+        "source_section": "attended",
+        "scope": "Attended adult sleep study after portable testing",
+        "criteria": [
+          {
+            "id": "SLEEP-SYMPTOMS",
+            "title": "Documented symptoms suggestive of obstructive sleep apnea",
+            "positive": "^The adult patient reports loud snoring and witnessed breathing pauses\\.$",
+            "negative": "^No symptoms suggestive of obstructive sleep apnea were recorded\\.$",
+            "minimum": null,
+            "match_distribution_from": null,
+            "gap": "Look for documented symptoms suggestive of obstructive sleep apnea.",
+            "source_section": "attended"
+          },
+          {
+            "id": "SLEEP-EVAL",
+            "title": "Comprehensive sleep evaluation with follow-up",
+            "positive": "^A comprehensive sleep evaluation was completed and follow-up was arranged\\.$",
+            "negative": "^A comprehensive sleep evaluation was completed and no follow-up was arranged\\.$",
+            "minimum": null,
+            "match_distribution_from": null,
+            "gap": "Verify that the sleep evaluation and follow-up are documented.",
+            "source_section": "attended"
+          },
+          {
+            "id": "SLEEP-PORTABLE",
+            "title": "Negative or technically inadequate portable test",
+            "positive": "^The portable sleep test was (?:negative|technically inadequate)\\.$",
+            "negative": "^The portable sleep test was positive and technically adequate\\.$",
+            "minimum": null,
+            "match_distribution_from": null,
+            "gap": "Check the portable test report for a negative result or a technical limitation.",
+            "source_section": "home-test"
+          }
+        ],
+        "additional_sources": [
+          {
+            "preset_id": "home-test",
+            "source_section": "home-test"
+          }
+        ]
+      },
+      "queries": [
+        {
+          "section": "attended",
+          "terms": [
+            "an",
+            "and",
+            "attended",
+            "evaluation",
+            "in",
+            "indications",
+            "lab",
+            "sleep",
+            "study",
+            "support",
+            "what"
+          ],
+          "vector": {
+            "29": 0.3779644730092272,
+            "82": 0.3779644730092272,
+            "120": 0.3779644730092272,
+            "268": 0.3779644730092272,
+            "415": 0.3779644730092272,
+            "437": 0.3779644730092272,
+            "455": 0.3779644730092272
+          }
+        },
+        {
+          "section": "home-test",
+          "terms": [
+            "a",
+            "does",
+            "handle",
+            "home",
+            "how",
+            "inadequate",
+            "negative",
+            "or",
+            "policy",
+            "sleep",
+            "technically",
+            "test",
+            "the"
+          ],
+          "vector": {
+            "82": 0.3779644730092272,
+            "83": 0.3779644730092272,
+            "87": 0.3779644730092272,
+            "116": 0.3779644730092272,
+            "367": 0.3779644730092272,
+            "415": 0.3779644730092272,
+            "434": 0.3779644730092272
+          }
+        }
+      ],
+      "sections": [
+        {
+          "id": "attended",
+          "locator": "Policy › Medical Necessity › Diagnosis › Attended NPSG",
+          "text": "The diagnostic in-lab pathway requires symptoms suggesting obstructive sleep apnea, a comprehensive sleep evaluation with follow-up, and a listed indication for attended testing. The bulletin lists conditions that can make portable monitoring less reliable.",
+          "terms": [
+            "evaluation",
+            "indications",
+            "attended",
+            "in",
+            "lab",
+            "laboratory",
+            "sleep",
+            "facility",
+            "polysomnography",
+            "diagnosis",
+            "symptoms",
+            "obstructive",
+            "apnea",
+            "follow",
+            "up",
+            "comorbid"
+          ],
+          "vector": {
+            "3": 0.20701966780270625,
+            "29": 0.23904572186687872,
+            "58": 0.23904572186687872,
+            "107": 0.23904572186687872,
+            "120": 0.23904572186687872,
+            "142": 0.11952286093343936,
+            "162": 0.20701966780270625,
+            "205": 0.23904572186687872,
+            "209": 0.11952286093343936,
+            "210": 0.11952286093343936,
+            "235": 0.11952286093343936,
+            "250": 0.23904572186687872,
+            "268": 0.20701966780270625,
+            "274": 0.11952286093343936,
+            "276": 0.20701966780270625,
+            "286": 0.11952286093343936,
+            "296": 0.11952286093343936,
+            "301": 0.20701966780270625,
+            "340": 0.20701966780270625,
+            "361": 0.11952286093343936,
+            "401": 0.11952286093343936,
+            "409": 0.23904572186687872,
+            "415": 0.2672612419124244,
+            "433": 0.11952286093343936,
+            "455": 0.23904572186687872,
+            "463": 0.11952286093343936,
+            "471": 0.11952286093343936,
+            "478": 0.11952286093343936,
+            "496": 0.11952286093343936,
+            "499": 0.11952286093343936
+          }
+        },
+        {
+          "id": "home-test",
+          "locator": "Policy › Medical Necessity › Diagnosis › Attended NPSG, item 3",
+          "text": "A negative or technically inadequate portable test is one of the listed reasons for attended testing when the rest of the diagnostic in-lab criteria are met.",
+          "terms": [
+            "negative",
+            "technically",
+            "inadequate",
+            "home",
+            "sleep",
+            "test",
+            "portable",
+            "monitoring",
+            "results",
+            "unsuccessful",
+            "invalid"
+          ],
+          "vector": {
+            "50": 0.14433756729740646,
+            "82": 0.25,
+            "83": 0.2886751345948129,
+            "87": 0.2886751345948129,
+            "101": 0.25,
+            "116": 0.2886751345948129,
+            "120": 0.14433756729740646,
+            "142": 0.25,
+            "183": 0.25,
+            "267": 0.14433756729740646,
+            "274": 0.14433756729740646,
+            "286": 0.2886751345948129,
+            "349": 0.14433756729740646,
+            "361": 0.25,
+            "367": 0.2886751345948129,
+            "369": 0.14433756729740646,
+            "371": 0.14433756729740646,
+            "415": 0.25,
+            "455": 0.14433756729740646,
+            "478": 0.14433756729740646,
+            "496": 0.14433756729740646
+          }
+        },
+        {
+          "id": "home-device",
+          "locator": "Policy › Medical Necessity › Diagnosis › Unattended (Home) Sleep Studies",
+          "text": "The home-testing criteria describe certain device types and require information on the apnea–hypopnea index and oxygen saturation. Use the bulletin’s device-specific criteria to check the test type.",
+          "terms": [
+            "measurements",
+            "home",
+            "sleep",
+            "testing",
+            "device",
+            "monitor",
+            "channels",
+            "oxygen",
+            "saturation",
+            "ahi",
+            "apnea",
+            "hypopnea",
+            "index"
+          ],
+          "vector": {
+            "8": 0.22360679774997894,
+            "26": 0.12909944487358055,
+            "71": 0.12909944487358055,
+            "82": 0.2581988897471611,
+            "87": 0.12909944487358055,
+            "107": 0.2581988897471611,
+            "123": 0.12909944487358055,
+            "127": 0.12909944487358055,
+            "167": 0.2581988897471611,
+            "188": 0.22360679774997894,
+            "224": 0.12909944487358055,
+            "296": 0.12909944487358055,
+            "316": 0.22360679774997894,
+            "322": 0.2581988897471611,
+            "369": 0.18257418583505539,
+            "373": 0.22360679774997894,
+            "379": 0.12909944487358055,
+            "399": 0.28867513459481287,
+            "410": 0.12909944487358055,
+            "415": 0.22360679774997894,
+            "439": 0.2581988897471611,
+            "467": 0.12909944487358055,
+            "491": 0.2581988897471611,
+            "496": 0.2581988897471611
+          }
+        },
+        {
+          "id": "repeat-test",
+          "locator": "Policy › Medical Necessity › Repeat Sleep Study Indications",
+          "text": "Examples for repeat testing include assessing positive airway pressure treatment when symptoms persist or recur after the device is checked, evaluating certain material health or weight changes, and assessing response after specified procedures or oral appliances. Equipment replacement alone is insufficient.",
+          "terms": [
+            "reasons",
+            "repeat",
+            "sleep",
+            "study",
+            "retest",
+            "repeated",
+            "followup",
+            "persistent",
+            "symptoms",
+            "substantial",
+            "weight",
+            "loss",
+            "change",
+            "treatment",
+            "response",
+            "replacement",
+            "equipment"
+          ],
+          "vector": {
+            "21": 0.14707146571833782,
+            "27": 0.207990461456963,
+            "28": 0.1039952307284815,
+            "48": 0.18012502336657812,
+            "60": 0.1039952307284815,
+            "82": 0.18012502336657812,
+            "88": 0.207990461456963,
+            "142": 0.1039952307284815,
+            "154": 0.28412025409505964,
+            "157": 0.1039952307284815,
+            "159": 0.18012502336657812,
+            "171": 0.1039952307284815,
+            "205": 0.207990461456963,
+            "208": 0.207990461456963,
+            "224": 0.31198569218544453,
+            "240": 0.1039952307284815,
+            "247": 0.1039952307284815,
+            "256": 0.18012502336657812,
+            "282": 0.207990461456963,
+            "302": 0.18012502336657812,
+            "311": 0.207990461456963,
+            "314": 0.1039952307284815,
+            "316": 0.1039952307284815,
+            "321": 0.1039952307284815,
+            "339": 0.18012502336657812,
+            "348": 0.1039952307284815,
+            "369": 0.14707146571833782,
+            "371": 0.18012502336657812,
+            "399": 0.1039952307284815,
+            "413": 0.207990461456963,
+            "415": 0.18012502336657812,
+            "461": 0.18012502336657812,
+            "464": 0.1039952307284815,
+            "495": 0.1039952307284815,
+            "496": 0.1039952307284815,
+            "499": 0.1039952307284815,
+            "508": 0.1039952307284815
+          }
+        }
+      ]
+    },
+    "AETNA-0157": {
+      "id": "AETNA-0157",
+      "revision": "2026-07-21",
+      "service": "Bariatric surgery",
+      "url": "https://www.aetna.com/cpb/medical/data/100_199/0157.html",
+      "rules": {
+        "policy_id": "AETNA-0157",
+        "review_marker": "2026-07-21",
+        "preset_id": "program",
+        "source_section": "program",
+        "scope": "Primary bariatric surgery · Preparatory program documentation",
+        "criteria": [
+          {
+            "id": "BARIATRIC-SESSIONS",
+            "title": "Program adherence and at least 12 sessions on separate dates",
+            "positive": "^Program records verify adherence across (?P<value>[0-9]+) sessions on separate dates\\.$",
+            "negative": "^Program records show that adherence was not met\\.$",
+            "minimum": 12,
+            "match_distribution_from": null,
+            "gap": "Verify documented participation and adherence, and confirm at least 12 separate session dates.",
+            "source_section": "program"
+          },
+          {
+            "id": "BARIATRIC-TIMING",
+            "title": "Final program session within two years before surgery",
+            "positive": "^The final program session occurred within two years before the planned surgery\\.$",
+            "negative": "^The final program session occurred more than two years before the planned surgery\\.$",
+            "minimum": null,
+            "match_distribution_from": null,
+            "gap": "Look for records that place the final program session within the two-year window.",
+            "source_section": "program"
+          },
+          {
+            "id": "BARIATRIC-COMPONENTS",
+            "title": "Nutrition, physical activity, and behavior change",
+            "positive": "^The program record documents nutrition, physical activity, and behavior change\\.$",
+            "negative": "^The program record confirms that behavior change was not included\\.$",
+            "minimum": null,
+            "match_distribution_from": null,
+            "gap": "Check the program records for all three components, including behavior change.",
+            "source_section": "program-components"
+          }
+        ],
+        "additional_sources": [
+          {
+            "preset_id": "program-components",
+            "source_section": "program-components"
+          }
+        ]
+      },
+      "queries": [
+        {
+          "section": "program",
+          "terms": [
+            "and",
+            "count",
+            "dates",
+            "documentation",
+            "for",
+            "need",
+            "preparatory",
+            "program",
+            "session",
+            "the",
+            "what"
+          ],
+          "vector": {
+            "164": 0.3779644730092272,
+            "205": 0.3779644730092272,
+            "222": 0.3779644730092272,
+            "229": 0.3779644730092272,
+            "399": 0.3779644730092272,
+            "407": 0.3779644730092272,
+            "463": 0.3779644730092272
+          }
+        },
+        {
+          "section": "program-components",
+          "terms": [
+            "activity",
+            "and",
+            "behavior",
+            "components",
+            "include",
+            "must",
+            "nutrition",
+            "program",
+            "the",
+            "which"
+          ],
+          "vector": {
+            "17": 0.3779644730092272,
+            "41": 0.3779644730092272,
+            "205": 0.3779644730092272,
+            "290": 0.3779644730092272,
+            "341": 0.3779644730092272,
+            "419": 0.3779644730092272,
+            "499": 0.3779644730092272
+          }
+        }
+      ],
+      "sections": [
+        {
+          "id": "bmi",
+          "locator": "Policy › Medical Necessity › Primary procedure selection, adult BMI",
+          "text": "For adults, the bulletin uses a pre-program BMI of at least 40, or at least 35 with a listed severe comorbidity. For people of Asian ancestry the corresponding thresholds are 37.5 and 32.5. One listed comorbidity is type 2 diabetes.",
+          "terms": [
+            "adult",
+            "bmi",
+            "thresholds",
+            "comorbidities",
+            "severe",
+            "obesity",
+            "weight",
+            "body",
+            "mass",
+            "index",
+            "criteria",
+            "preparatory",
+            "measurement",
+            "hypertension",
+            "diabetes",
+            "apnea"
+          ],
+          "vector": {
+            "10": 0.1111804630348589,
+            "15": 0.1111804630348589,
+            "43": 0.1111804630348589,
+            "71": 0.1111804630348589,
+            "102": 0.2223609260697178,
+            "107": 0.19257021078540906,
+            "129": 0.1111804630348589,
+            "133": 0.2223609260697178,
+            "151": 0.1111804630348589,
+            "156": 0.1111804630348589,
+            "172": 0.1111804630348589,
+            "174": 0.19257021078540906,
+            "195": 0.19257021078540906,
+            "205": 0.1111804630348589,
+            "217": 0.2223609260697178,
+            "228": 0.19257021078540906,
+            "229": 0.19257021078540906,
+            "282": 0.19257021078540906,
+            "294": 0.19257021078540906,
+            "296": 0.1111804630348589,
+            "318": 0.1111804630348589,
+            "349": 0.1111804630348589,
+            "369": 0.19257021078540906,
+            "378": 0.19257021078540906,
+            "384": 0.19257021078540906,
+            "397": 0.1111804630348589,
+            "409": 0.1111804630348589,
+            "431": 0.3498031294802271,
+            "439": 0.19257021078540906,
+            "441": 0.15723291869481804,
+            "446": 0.15723291869481804,
+            "477": 0.1111804630348589,
+            "478": 0.15723291869481804,
+            "480": 0.1111804630348589,
+            "500": 0.2223609260697178
+          }
+        },
+        {
+          "id": "program",
+          "locator": "Policy › Medical Necessity › Primary procedure selection, program participation and timing",
+          "text": "The bulletin asks for evidence of program participation and adherence, including at least 12 sessions on different dates. The program may start earlier if the last session is within two years before surgery.",
+          "terms": [
+            "session",
+            "count",
+            "dates",
+            "documentation",
+            "preparatory",
+            "program",
+            "participation",
+            "separate",
+            "12",
+            "months",
+            "years",
+            "timing",
+            "window",
+            "records"
+          ],
+          "vector": {
+            "9": 0.2048880636766355,
+            "20": 0.2048880636766355,
+            "60": 0.2048880636766355,
+            "61": 0.1182921787174467,
+            "63": 0.1182921787174467,
+            "79": 0.1182921787174467,
+            "102": 0.2365843574348934,
+            "164": 0.3231802423940822,
+            "165": 0.1182921787174467,
+            "205": 0.2645093528187647,
+            "208": 0.2365843574348934,
+            "222": 0.2365843574348934,
+            "225": 0.2048880636766355,
+            "229": 0.2048880636766355,
+            "232": 0.1182921787174467,
+            "257": 0.2048880636766355,
+            "280": 0.1182921787174467,
+            "296": 0.1182921787174467,
+            "332": 0.1182921787174467,
+            "393": 0.1182921787174467,
+            "405": 0.1182921787174467,
+            "407": 0.2365843574348934,
+            "416": 0.1182921787174467,
+            "428": 0.3548765361523401,
+            "446": 0.1182921787174467,
+            "463": 0.2048880636766355,
+            "507": 0.1182921787174467
+          }
+        },
+        {
+          "id": "program-components",
+          "locator": "Policy › Medical Necessity › Primary procedure selection, program components",
+          "text": "The intensive program covers nutrition, physical activity, and behavior change. It may use individual or group sessions and can be delivered in person or remotely.",
+          "terms": [
+            "nutrition",
+            "activity",
+            "behavior",
+            "components",
+            "program",
+            "include",
+            "dietary",
+            "exercise",
+            "behavioral",
+            "modification",
+            "format",
+            "group",
+            "remote",
+            "areas",
+            "sessions",
+            "address"
+          ],
+          "vector": {
+            "35": 0.1259881576697424,
+            "41": 0.2519763153394848,
+            "48": 0.1259881576697424,
+            "58": 0.21821789023599236,
+            "102": 0.2519763153394848,
+            "134": 0.1259881576697424,
+            "164": 0.2519763153394848,
+            "185": 0.1259881576697424,
+            "197": 0.1259881576697424,
+            "205": 0.2519763153394848,
+            "231": 0.21821789023599236,
+            "256": 0.21821789023599236,
+            "263": 0.1259881576697424,
+            "270": 0.21821789023599236,
+            "288": 0.1259881576697424,
+            "290": 0.21821789023599236,
+            "341": 0.2519763153394848,
+            "361": 0.21821789023599236,
+            "379": 0.1259881576697424,
+            "405": 0.21821789023599236,
+            "411": 0.21821789023599236,
+            "419": 0.2519763153394848,
+            "465": 0.1259881576697424,
+            "474": 0.21821789023599236,
+            "499": 0.21821789023599236
+          }
+        },
+        {
+          "id": "assessment",
+          "locator": "Policy › Medical Necessity › Primary procedure selection, behavioral health assessment",
+          "text": "A qualified behavioral health clinician assesses psychosocial functioning, substance use disorders, and problematic eating behavior. The policy calls for referral and treatment of issues identified in the assessment.",
+          "terms": [
+            "behavioral",
+            "health",
+            "assessment",
+            "cover",
+            "qualified",
+            "clinician",
+            "psychosocial",
+            "functioning",
+            "substance",
+            "use",
+            "eating",
+            "behaviors",
+            "evaluation"
+          ],
+          "vector": {
+            "10": 0.2626128657194451,
+            "29": 0.22742941307367098,
+            "33": 0.22742941307367098,
+            "41": 0.13130643285972254,
+            "45": 0.2626128657194451,
+            "56": 0.2626128657194451,
+            "62": 0.2626128657194451,
+            "68": 0.22742941307367098,
+            "82": 0.13130643285972254,
+            "147": 0.13130643285972254,
+            "154": 0.2626128657194451,
+            "157": 0.13130643285972254,
+            "183": 0.13130643285972254,
+            "258": 0.2626128657194451,
+            "263": 0.13130643285972254,
+            "311": 0.13130643285972254,
+            "314": 0.2626128657194451,
+            "361": 0.2626128657194451,
+            "379": 0.2626128657194451,
+            "411": 0.2626128657194451,
+            "420": 0.13130643285972254,
+            "493": 0.13130643285972254
+          }
+        }
+      ]
+    },
+    "AETNA-0236": {
+      "id": "AETNA-0236",
+      "revision": "2026-04-09",
+      "service": "Lumbar spine MRI",
+      "url": "https://www.aetna.com/cpb/medical/data/200_299/0236.html",
+      "rules": {
+        "policy_id": "AETNA-0236",
+        "review_marker": "2026-04-09",
+        "preset_id": "radiculopathy",
+        "source_section": "radiculopathy",
+        "scope": "Persistent pain with radiculopathy",
+        "criteria": [
+          {
+            "id": "RADICULAR-PAIN",
+            "title": "Persistent pain with radicular symptoms",
+            "positive": "^persistent (?:low )?back pain with (?P<distribution>[^.]+) radicular symptoms\\.$",
+            "negative": "^no persistent back pain or radicular symptoms are documented\\.$",
+            "minimum": null,
+            "match_distribution_from": null,
+            "gap": "Verify whether the chart describes persistent pain with radicular symptoms.",
+            "source_section": null
+          },
+          {
+            "id": "EXAM-FINDINGS",
+            "title": "Objective motor or reflex findings in the affected nerve root distribution",
+            "positive": "^exam shows an objective (?:motor|reflex) deficit in the (?P<distribution>[^.]+) distribution\\.$",
+            "negative": "^exam shows no objective motor or reflex changes in the affected distribution\\.$",
+            "minimum": null,
+            "match_distribution_from": "RADICULAR-PAIN",
+            "gap": "Look for a documented objective motor or reflex change in the affected nerve root distribution.",
+            "source_section": null
+          },
+          {
+            "id": "CONSERVATIVE-TRIAL",
+            "title": "At least six weeks of conservative treatment without improvement",
+            "positive": "^completed (?P<value>[0-9]+) weeks of conservative treatment without improvement\\.$",
+            "negative": "^symptoms improved after conservative treatment\\.$",
+            "minimum": 6,
+            "match_distribution_from": null,
+            "gap": "Verify the duration of conservative treatment and whether symptoms improved.",
+            "source_section": null
+          }
+        ],
+        "additional_sources": []
+      },
+      "queries": [
+        {
+          "section": "radiculopathy",
+          "terms": [
+            "and",
+            "are",
+            "exam",
+            "findings",
+            "for",
+            "history",
+            "pain",
+            "persistent",
+            "radiculopathy",
+            "required",
+            "treatment",
+            "what",
+            "with"
+          ],
+          "vector": {
+            "36": 0.35355339059327373,
+            "89": 0.35355339059327373,
+            "145": 0.35355339059327373,
+            "154": 0.35355339059327373,
+            "311": 0.35355339059327373,
+            "355": 0.35355339059327373,
+            "433": 0.35355339059327373,
+            "445": 0.35355339059327373
+          }
+        }
+      ],
+      "sections": [
+        {
+          "id": "radiculopathy",
+          "locator": "Policy › Medical Necessity, persistent back or neck pain",
+          "text": "For persistent pain with radiculopathy, the bulletin looks for objective motor or reflex changes in the affected nerve root distribution and lack of improvement after six weeks of conservative therapy.",
+          "terms": [
+            "persistent",
+            "pain",
+            "radiculopathy",
+            "back",
+            "objective",
+            "exam",
+            "findings",
+            "motor",
+            "reflex",
+            "nerve",
+            "root",
+            "treatment",
+            "history",
+            "six",
+            "weeks",
+            "unsuccessful",
+            "conservative",
+            "management",
+            "duration"
+          ],
+          "vector": {
+            "1": 0.11396057645963795,
+            "21": 0.11396057645963795,
+            "28": 0.2279211529192759,
+            "29": 0.19738550848793068,
+            "36": 0.19738550848793068,
+            "52": 0.19738550848793068,
+            "91": 0.2279211529192759,
+            "101": 0.19738550848793068,
+            "145": 0.19738550848793068,
+            "154": 0.2279211529192759,
+            "232": 0.11396057645963795,
+            "238": 0.2279211529192759,
+            "260": 0.11396057645963795,
+            "276": 0.2279211529192759,
+            "294": 0.2279211529192759,
+            "296": 0.11396057645963795,
+            "311": 0.19738550848793068,
+            "330": 0.11396057645963795,
+            "338": 0.19738550848793068,
+            "352": 0.11396057645963795,
+            "355": 0.2279211529192759,
+            "365": 0.2279211529192759,
+            "433": 0.2279211529192759,
+            "436": 0.11396057645963795,
+            "440": 0.2279211529192759,
+            "445": 0.19738550848793068,
+            "467": 0.2279211529192759,
+            "508": 0.11396057645963795
+          }
+        },
+        {
+          "id": "degenerative",
+          "locator": "Policy › Medical Necessity, spondylolisthesis and degenerative disease",
+          "text": "The bulletin separately lists spondylolisthesis and degenerative spine disease that have not improved after four weeks of conservative treatment.",
+          "terms": [
+            "spondylolisthesis",
+            "degenerative",
+            "spine",
+            "disease",
+            "conservative",
+            "therapy",
+            "duration",
+            "four",
+            "weeks"
+          ],
+          "vector": {
+            "8": 0.16222142113076254,
+            "21": 0.16222142113076254,
+            "28": 0.3244428422615251,
+            "31": 0.3244428422615251,
+            "47": 0.3244428422615251,
+            "57": 0.16222142113076254,
+            "82": 0.16222142113076254,
+            "116": 0.3244428422615251,
+            "232": 0.2809757434745082,
+            "238": 0.3244428422615251,
+            "296": 0.16222142113076254,
+            "311": 0.16222142113076254,
+            "323": 0.16222142113076254,
+            "338": 0.2809757434745082,
+            "463": 0.16222142113076254,
+            "505": 0.3244428422615251
+          }
+        },
+        {
+          "id": "neurologic",
+          "locator": "Policy › Medical Necessity, compression and neurological deficit",
+          "text": "The listed indications include a rapidly worsening neurological deficit or substantial motor weakness. Suspected spinal cord or cauda equina compression is also listed.",
+          "terms": [
+            "rapidly",
+            "progressing",
+            "progressive",
+            "neurological",
+            "deficit",
+            "findings",
+            "indications",
+            "weakness",
+            "spinal",
+            "cord",
+            "cauda",
+            "equina",
+            "compression"
+          ],
+          "vector": {
+            "7": 0.26490647141300877,
+            "31": 0.13245323570650439,
+            "36": 0.22941573387056174,
+            "61": 0.22941573387056174,
+            "91": 0.13245323570650439,
+            "95": 0.26490647141300877,
+            "123": 0.26490647141300877,
+            "132": 0.26490647141300877,
+            "163": 0.26490647141300877,
+            "216": 0.22941573387056174,
+            "261": 0.26490647141300877,
+            "268": 0.26490647141300877,
+            "343": 0.26490647141300877,
+            "362": 0.13245323570650439,
+            "427": 0.26490647141300877,
+            "459": 0.26490647141300877,
+            "461": 0.13245323570650439,
+            "478": 0.1873171623163388,
+            "499": 0.13245323570650439,
+            "506": 0.13245323570650439
+          }
+        },
+        {
+          "id": "post-surgery",
+          "locator": "Policy › Medical Necessity, recurrent postoperative symptoms",
+          "text": "Reassessment of symptoms that return after spinal surgery is one of the bulletin’s listed indications.",
+          "terms": [
+            "recurrent",
+            "symptoms",
+            "recurrence",
+            "returning",
+            "after",
+            "surgery",
+            "spine",
+            "postoperative",
+            "post",
+            "surgical"
+          ],
+          "vector": {
+            "21": 0.31440905434759225,
+            "23": 0.27228622824485704,
+            "34": 0.15720452717379613,
+            "63": 0.31440905434759225,
+            "72": 0.27228622824485704,
+            "80": 0.27228622824485704,
+            "90": 0.27228622824485704,
+            "95": 0.15720452717379613,
+            "205": 0.31440905434759225,
+            "268": 0.15720452717379613,
+            "296": 0.15720452717379613,
+            "347": 0.27228622824485704,
+            "349": 0.42949075541865317,
+            "478": 0.15720452717379613,
+            "481": 0.15720452717379613
+          }
+        }
+      ]
+    },
+    "AETNA-0660": {
+      "id": "AETNA-0660",
+      "revision": "2026-10-08",
+      "service": "Total knee arthroplasty",
+      "url": "https://www.aetna.com/cpb/medical/data/600_699/0660.html",
+      "rules": {
+        "policy_id": "AETNA-0660",
+        "review_marker": "2026-10-08",
+        "preset_id": "function",
+        "source_section": "function",
+        "scope": "Knee osteoarthritis · Joint disease documentation",
+        "criteria": [
+          {
+            "id": "KNEE-FUNCTION",
+            "title": "Knee osteoarthritis pain interferes with daily activities",
+            "positive": "^Knee osteoarthritis pain limits [^.]+ during daily activities\\.$",
+            "negative": "^Knee pain does not interfere with daily activities\\.$",
+            "minimum": null,
+            "match_distribution_from": null,
+            "gap": "Look for chart documentation of which daily activities knee pain limits.",
+            "source_section": "function"
+          },
+          {
+            "id": "KNEE-EXAM",
+            "title": "Qualifying knee exam finding",
+            "positive": "^Knee exam documents (?:reduced range of motion(?: and crepitus)?|crepitus|effusion|swelling)\\.$",
+            "negative": "^Knee exam documents no limitation of motion, crepitus, effusion, or swelling\\.$",
+            "minimum": null,
+            "match_distribution_from": null,
+            "gap": "Look for restricted motion, crepitus, effusion, or swelling on the recorded exam.",
+            "source_section": "function"
+          },
+          {
+            "id": "KNEE-OTHER-PAIN",
+            "title": "Other reasonable sources of knee pain ruled out",
+            "positive": "^Other reasonable sources of knee pain were ruled out\\.$",
+            "negative": "^Other reasonable sources of knee pain have not been ruled out\\.$",
+            "minimum": null,
+            "match_distribution_from": null,
+            "gap": "Verify whether the chart addresses other reasonable sources of pain.",
+            "source_section": "function"
+          },
+          {
+            "id": "KNEE-XRAY",
+            "title": "Kellgren-Lawrence grade 3 or 4 osteoarthritis on radiographs",
+            "positive": "^Knee radiographs document Kellgren-Lawrence grade (?:3|4) osteoarthritis\\.$",
+            "negative": "^Knee radiographs document Kellgren-Lawrence grade (?:1|2) osteoarthritis\\.$",
+            "minimum": null,
+            "match_distribution_from": null,
+            "gap": "Verify whether the radiology report documents grade 3 or 4 osteoarthritis for this pathway.",
+            "source_section": "radiographs"
+          }
+        ],
+        "additional_sources": [
+          {
+            "preset_id": "radiographs",
+            "source_section": "radiographs"
+          }
+        ]
+      },
+      "queries": [
+        {
+          "section": "function",
+          "terms": [
+            "advanced",
+            "and",
+            "disease",
+            "exam",
+            "findings",
+            "functional",
+            "joint",
+            "knee",
+            "limitations",
+            "pain",
+            "physical",
+            "support",
+            "what"
+          ],
+          "vector": {
+            "20": 0.30151134457776363,
+            "35": 0.30151134457776363,
+            "36": 0.30151134457776363,
+            "114": 0.30151134457776363,
+            "116": 0.30151134457776363,
+            "248": 0.30151134457776363,
+            "289": 0.30151134457776363,
+            "355": 0.30151134457776363,
+            "428": 0.30151134457776363,
+            "437": 0.30151134457776363,
+            "445": 0.30151134457776363
+          }
+        },
+        {
+          "section": "radiographs",
+          "terms": [
+            "advanced",
+            "disease",
+            "findings",
+            "joint",
+            "pathway",
+            "radiographic",
+            "support",
+            "the",
+            "what"
+          ],
+          "vector": {
+            "20": 0.3779644730092272,
+            "36": 0.3779644730092272,
+            "116": 0.3779644730092272,
+            "254": 0.3779644730092272,
+            "289": 0.3779644730092272,
+            "433": 0.3779644730092272,
+            "437": 0.3779644730092272
+          }
+        }
+      ],
+      "sections": [
+        {
+          "id": "function",
+          "locator": "Policy › Medical Necessity › Primary TKA › Advanced joint disease",
+          "text": "The advanced joint disease pathway asks for pain and impaired daily activities, with an exam showing reduced motion, crepitus, effusion, or swelling. The record should also address other reasonable sources of pain.",
+          "terms": [
+            "pain",
+            "functional",
+            "limitations",
+            "disability",
+            "daily",
+            "activities",
+            "physical",
+            "exam",
+            "findings",
+            "advanced",
+            "knee",
+            "joint",
+            "disease",
+            "swelling",
+            "effusion",
+            "crepitus",
+            "limited",
+            "motion"
+          ],
+          "vector": {
+            "3": 0.21575562658970995,
+            "15": 0.10787781329485498,
+            "20": 0.21575562658970995,
+            "27": 0.10787781329485498,
+            "31": 0.21575562658970995,
+            "35": 0.40260548022582804,
+            "36": 0.1868498536361181,
+            "41": 0.1868498536361181,
+            "58": 0.10787781329485498,
+            "67": 0.10787781329485498,
+            "114": 0.1868498536361181,
+            "116": 0.21575562658970995,
+            "125": 0.21575562658970995,
+            "150": 0.21575562658970995,
+            "248": 0.1868498536361181,
+            "280": 0.10787781329485498,
+            "289": 0.21575562658970995,
+            "321": 0.1868498536361181,
+            "327": 0.10787781329485498,
+            "355": 0.2412221237913263,
+            "361": 0.10787781329485498,
+            "390": 0.21575562658970995,
+            "403": 0.10787781329485498,
+            "428": 0.1868498536361181,
+            "433": 0.10787781329485498,
+            "445": 0.21575562658970995,
+            "497": 0.21575562658970995
+          }
+        },
+        {
+          "id": "radiographs",
+          "locator": "Policy › Medical Necessity › Primary TKA › Advanced joint disease, radiographic criteria",
+          "text": "The imaging alternatives include grade 3 or 4 osteoarthritis on the Kellgren–Lawrence scale, osteonecrosis of a femoral or tibial condyle, or joint-space narrowing consistent with rheumatoid arthritis.",
+          "terms": [
+            "radiographic",
+            "findings",
+            "imaging",
+            "x",
+            "rays",
+            "advanced",
+            "joint",
+            "disease",
+            "pathway",
+            "kellgren",
+            "lawrence",
+            "grade",
+            "osteoarthritis",
+            "avascular",
+            "necrosis",
+            "narrowing"
+          ],
+          "vector": {
+            "20": 0.21004201260420147,
+            "36": 0.21004201260420147,
+            "39": 0.24253562503633297,
+            "50": 0.24253562503633297,
+            "55": 0.24253562503633297,
+            "77": 0.24253562503633297,
+            "81": 0.21004201260420147,
+            "116": 0.21004201260420147,
+            "178": 0.12126781251816648,
+            "184": 0.21004201260420147,
+            "185": 0.12126781251816648,
+            "202": 0.24253562503633297,
+            "210": 0.12126781251816648,
+            "211": 0.24253562503633297,
+            "237": 0.12126781251816648,
+            "245": 0.12126781251816648,
+            "254": 0.21004201260420147,
+            "261": 0.12126781251816648,
+            "280": 0.21004201260420147,
+            "287": 0.12126781251816648,
+            "289": 0.24253562503633297,
+            "353": 0.12126781251816648,
+            "387": 0.12126781251816648,
+            "401": 0.12126781251816648,
+            "402": 0.12126781251816648,
+            "410": 0.21004201260420147,
+            "433": 0.21004201260420147,
+            "444": 0.12126781251816648,
+            "499": 0.12126781251816648
+          }
+        },
+        {
+          "id": "conservative-care",
+          "locator": "Policy › Medical Necessity › Primary TKA › Footnotes 1 and 2",
+          "text": "For osteoarthritis, traumatic arthritis, or avascular necrosis, the bulletin calls for documentation of 12 or more weeks of nonsurgical care, or 24 or more with a relative contraindication. At least half must be formal in-person physical therapy within the prior year, verified through therapy notes or claims history.",
+          "terms": [
+            "duration",
+            "physical",
+            "therapy",
+            "records",
+            "document",
+            "unsuccessful",
+            "nonsurgical",
+            "treatment",
+            "weeks",
+            "conservative",
+            "management",
+            "formal",
+            "in",
+            "person",
+            "notes",
+            "claims"
+          ],
+          "vector": {
+            "6": 0.11043152607484653,
+            "17": 0.11043152607484653,
+            "28": 0.22086305214969307,
+            "35": 0.22086305214969307,
+            "52": 0.19127301391900145,
+            "59": 0.11043152607484653,
+            "61": 0.11043152607484653,
+            "67": 0.3312945782245396,
+            "82": 0.11043152607484653,
+            "92": 0.22086305214969307,
+            "99": 0.15617376188860607,
+            "101": 0.19127301391900145,
+            "134": 0.22086305214969307,
+            "145": 0.11043152607484653,
+            "164": 0.11043152607484653,
+            "202": 0.11043152607484653,
+            "232": 0.2469323991623974,
+            "238": 0.19127301391900145,
+            "243": 0.19127301391900145,
+            "257": 0.19127301391900145,
+            "258": 0.11043152607484653,
+            "280": 0.11043152607484653,
+            "284": 0.11043152607484653,
+            "288": 0.22086305214969307,
+            "296": 0.11043152607484653,
+            "304": 0.11043152607484653,
+            "311": 0.19127301391900145,
+            "332": 0.11043152607484653,
+            "338": 0.19127301391900145,
+            "349": 0.22086305214969307,
+            "387": 0.11043152607484653,
+            "410": 0.11043152607484653,
+            "414": 0.11043152607484653,
+            "428": 0.11043152607484653,
+            "446": 0.11043152607484653,
+            "483": 0.11043152607484653,
+            "495": 0.11043152607484653
+          }
+        },
+        {
+          "id": "exception",
+          "locator": "Policy › Medical Necessity › Primary TKA › Advanced joint disease, conservative therapy exception",
+          "text": "If conservative therapy is inappropriate for the advanced joint disease pathway, the chart must explain why it is unreasonable. The policy lists examples such as severe angular deformity or bone-on-bone disease in a weight-bearing compartment.",
+          "terms": [
+            "record",
+            "explain",
+            "conservative",
+            "treatment",
+            "inappropriate",
+            "exception",
+            "reason",
+            "why",
+            "unrealistic",
+            "reasonable",
+            "nonsurgical"
+          ],
+          "vector": {
+            "17": 0.13245323570650439,
+            "20": 0.13245323570650439,
+            "31": 0.22941573387056174,
+            "67": 0.22941573387056174,
+            "91": 0.13245323570650439,
+            "116": 0.1873171623163388,
+            "141": 0.26490647141300877,
+            "162": 0.22941573387056174,
+            "172": 0.13245323570650439,
+            "176": 0.13245323570650439,
+            "216": 0.1873171623163388,
+            "217": 0.13245323570650439,
+            "232": 0.13245323570650439,
+            "238": 0.26490647141300877,
+            "267": 0.26490647141300877,
+            "282": 0.13245323570650439,
+            "288": 0.22941573387056174,
+            "289": 0.13245323570650439,
+            "311": 0.22941573387056174,
+            "315": 0.13245323570650439,
+            "321": 0.13245323570650439,
+            "346": 0.22941573387056174,
+            "373": 0.13245323570650439,
+            "415": 0.13245323570650439,
+            "430": 0.13245323570650439,
+            "433": 0.13245323570650439,
+            "439": 0.26490647141300877,
+            "450": 0.22941573387056174,
+            "463": 0.13245323570650439
+          }
+        }
+      ]
+    }
+  }
+}
