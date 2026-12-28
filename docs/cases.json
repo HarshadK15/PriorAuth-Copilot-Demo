@@ -1,0 +1,628 @@
+[
+  {
+    "id": "review-sleep-ready",
+    "label": "Complete chart",
+    "service": "Polysomnography (sleep study)",
+    "scope": "Attended adult sleep study after portable testing",
+    "source": "https://www.aetna.com/cpb/medical/data/1_99/0004.html",
+    "policy": "AETNA-0004",
+    "revision": "Last reviewed 2026-10-06",
+    "phase": "pending review",
+    "items": [
+      {
+        "title": "Documented symptoms suggestive of obstructive sleep apnea",
+        "status": "met",
+        "detail": "Documentation criterion met.",
+        "evidence": [
+          {
+            "note_id": "note-1",
+            "quote": "The adult patient reports loud snoring and witnessed breathing pauses."
+          }
+        ],
+        "locator": "Policy › Medical Necessity › Diagnosis › Attended NPSG",
+        "policy": "The diagnostic in-lab pathway requires symptoms suggesting obstructive sleep apnea, a comprehensive sleep evaluation with follow-up, and a listed indication for attended testing. The bulletin lists conditions that can make portable monitoring less reliable."
+      },
+      {
+        "title": "Comprehensive sleep evaluation with follow-up",
+        "status": "met",
+        "detail": "Documentation criterion met.",
+        "evidence": [
+          {
+            "note_id": "note-2",
+            "quote": "A comprehensive sleep evaluation was completed and follow-up was arranged."
+          }
+        ],
+        "locator": "Policy › Medical Necessity › Diagnosis › Attended NPSG",
+        "policy": "The diagnostic in-lab pathway requires symptoms suggesting obstructive sleep apnea, a comprehensive sleep evaluation with follow-up, and a listed indication for attended testing. The bulletin lists conditions that can make portable monitoring less reliable."
+      },
+      {
+        "title": "Negative or technically inadequate portable test",
+        "status": "met",
+        "detail": "Documentation criterion met.",
+        "evidence": [
+          {
+            "note_id": "note-3",
+            "quote": "The portable sleep test was technically inadequate."
+          }
+        ],
+        "locator": "Policy › Medical Necessity › Diagnosis › Attended NPSG, item 3",
+        "policy": "A negative or technically inadequate portable test is one of the listed reasons for attended testing when the rest of the diagnostic in-lab criteria are met."
+      }
+    ]
+  },
+  {
+    "id": "review-sleep-no-follow-up",
+    "label": "Follow-up plan missing",
+    "service": "Polysomnography (sleep study)",
+    "scope": "Attended adult sleep study after portable testing",
+    "source": "https://www.aetna.com/cpb/medical/data/1_99/0004.html",
+    "policy": "AETNA-0004",
+    "revision": "Last reviewed 2026-10-06",
+    "phase": "needs documentation",
+    "items": [
+      {
+        "title": "Comprehensive sleep evaluation with follow-up",
+        "status": "insufficient_evidence",
+        "detail": "Verify that the sleep evaluation and follow-up are documented.",
+        "evidence": [],
+        "locator": "Policy › Medical Necessity › Diagnosis › Attended NPSG",
+        "policy": "The diagnostic in-lab pathway requires symptoms suggesting obstructive sleep apnea, a comprehensive sleep evaluation with follow-up, and a listed indication for attended testing. The bulletin lists conditions that can make portable monitoring less reliable."
+      },
+      {
+        "title": "Documented symptoms suggestive of obstructive sleep apnea",
+        "status": "met",
+        "detail": "Documentation criterion met.",
+        "evidence": [
+          {
+            "note_id": "note-1",
+            "quote": "The adult patient reports loud snoring and witnessed breathing pauses."
+          }
+        ],
+        "locator": "Policy › Medical Necessity › Diagnosis › Attended NPSG",
+        "policy": "The diagnostic in-lab pathway requires symptoms suggesting obstructive sleep apnea, a comprehensive sleep evaluation with follow-up, and a listed indication for attended testing. The bulletin lists conditions that can make portable monitoring less reliable."
+      },
+      {
+        "title": "Negative or technically inadequate portable test",
+        "status": "met",
+        "detail": "Documentation criterion met.",
+        "evidence": [
+          {
+            "note_id": "note-3",
+            "quote": "The portable sleep test was negative."
+          }
+        ],
+        "locator": "Policy › Medical Necessity › Diagnosis › Attended NPSG, item 3",
+        "policy": "A negative or technically inadequate portable test is one of the listed reasons for attended testing when the rest of the diagnostic in-lab criteria are met."
+      }
+    ]
+  },
+  {
+    "id": "review-sleep-positive-portable",
+    "label": "Positive portable test",
+    "service": "Polysomnography (sleep study)",
+    "scope": "Attended adult sleep study after portable testing",
+    "source": "https://www.aetna.com/cpb/medical/data/1_99/0004.html",
+    "policy": "AETNA-0004",
+    "revision": "Last reviewed 2026-10-06",
+    "phase": "needs documentation",
+    "items": [
+      {
+        "title": "Negative or technically inadequate portable test",
+        "status": "not_met",
+        "detail": "Check the portable test report for a negative result or a technical limitation.",
+        "evidence": [
+          {
+            "note_id": "note-3",
+            "quote": "The portable sleep test was positive and technically adequate."
+          }
+        ],
+        "locator": "Policy › Medical Necessity › Diagnosis › Attended NPSG, item 3",
+        "policy": "A negative or technically inadequate portable test is one of the listed reasons for attended testing when the rest of the diagnostic in-lab criteria are met."
+      },
+      {
+        "title": "Documented symptoms suggestive of obstructive sleep apnea",
+        "status": "met",
+        "detail": "Documentation criterion met.",
+        "evidence": [
+          {
+            "note_id": "note-1",
+            "quote": "The adult patient reports loud snoring and witnessed breathing pauses."
+          }
+        ],
+        "locator": "Policy › Medical Necessity › Diagnosis › Attended NPSG",
+        "policy": "The diagnostic in-lab pathway requires symptoms suggesting obstructive sleep apnea, a comprehensive sleep evaluation with follow-up, and a listed indication for attended testing. The bulletin lists conditions that can make portable monitoring less reliable."
+      },
+      {
+        "title": "Comprehensive sleep evaluation with follow-up",
+        "status": "met",
+        "detail": "Documentation criterion met.",
+        "evidence": [
+          {
+            "note_id": "note-2",
+            "quote": "A comprehensive sleep evaluation was completed and follow-up was arranged."
+          }
+        ],
+        "locator": "Policy › Medical Necessity › Diagnosis › Attended NPSG",
+        "policy": "The diagnostic in-lab pathway requires symptoms suggesting obstructive sleep apnea, a comprehensive sleep evaluation with follow-up, and a listed indication for attended testing. The bulletin lists conditions that can make portable monitoring less reliable."
+      }
+    ]
+  },
+  {
+    "id": "review-bariatric-ready",
+    "label": "Complete chart",
+    "service": "Bariatric surgery",
+    "scope": "Primary bariatric surgery · Preparatory program documentation",
+    "source": "https://www.aetna.com/cpb/medical/data/100_199/0157.html",
+    "policy": "AETNA-0157",
+    "revision": "Last reviewed 2026-07-21",
+    "phase": "pending review",
+    "items": [
+      {
+        "title": "Program adherence and at least 12 sessions on separate dates",
+        "status": "met",
+        "detail": "Documentation criterion met.",
+        "evidence": [
+          {
+            "note_id": "note-1",
+            "quote": "Program records verify adherence across 14 sessions on separate dates."
+          }
+        ],
+        "locator": "Policy › Medical Necessity › Primary procedure selection, program participation and timing",
+        "policy": "The bulletin asks for evidence of program participation and adherence, including at least 12 sessions on different dates. The program may start earlier if the last session is within two years before surgery."
+      },
+      {
+        "title": "Final program session within two years before surgery",
+        "status": "met",
+        "detail": "Documentation criterion met.",
+        "evidence": [
+          {
+            "note_id": "note-2",
+            "quote": "The final program session occurred within two years before the planned surgery."
+          }
+        ],
+        "locator": "Policy › Medical Necessity › Primary procedure selection, program participation and timing",
+        "policy": "The bulletin asks for evidence of program participation and adherence, including at least 12 sessions on different dates. The program may start earlier if the last session is within two years before surgery."
+      },
+      {
+        "title": "Nutrition, physical activity, and behavior change",
+        "status": "met",
+        "detail": "Documentation criterion met.",
+        "evidence": [
+          {
+            "note_id": "note-3",
+            "quote": "The program record documents nutrition, physical activity, and behavior change."
+          }
+        ],
+        "locator": "Policy › Medical Necessity › Primary procedure selection, program components",
+        "policy": "The intensive program covers nutrition, physical activity, and behavior change. It may use individual or group sessions and can be delivered in person or remotely."
+      }
+    ]
+  },
+  {
+    "id": "review-bariatric-missing-components",
+    "label": "Program components incomplete",
+    "service": "Bariatric surgery",
+    "scope": "Primary bariatric surgery · Preparatory program documentation",
+    "source": "https://www.aetna.com/cpb/medical/data/100_199/0157.html",
+    "policy": "AETNA-0157",
+    "revision": "Last reviewed 2026-07-21",
+    "phase": "needs documentation",
+    "items": [
+      {
+        "title": "Nutrition, physical activity, and behavior change",
+        "status": "insufficient_evidence",
+        "detail": "Check the program records for all three components, including behavior change.",
+        "evidence": [],
+        "locator": "Policy › Medical Necessity › Primary procedure selection, program components",
+        "policy": "The intensive program covers nutrition, physical activity, and behavior change. It may use individual or group sessions and can be delivered in person or remotely."
+      },
+      {
+        "title": "Program adherence and at least 12 sessions on separate dates",
+        "status": "met",
+        "detail": "Documentation criterion met.",
+        "evidence": [
+          {
+            "note_id": "note-1",
+            "quote": "Program records verify adherence across 12 sessions on separate dates."
+          }
+        ],
+        "locator": "Policy › Medical Necessity › Primary procedure selection, program participation and timing",
+        "policy": "The bulletin asks for evidence of program participation and adherence, including at least 12 sessions on different dates. The program may start earlier if the last session is within two years before surgery."
+      },
+      {
+        "title": "Final program session within two years before surgery",
+        "status": "met",
+        "detail": "Documentation criterion met.",
+        "evidence": [
+          {
+            "note_id": "note-2",
+            "quote": "The final program session occurred within two years before the planned surgery."
+          }
+        ],
+        "locator": "Policy › Medical Necessity › Primary procedure selection, program participation and timing",
+        "policy": "The bulletin asks for evidence of program participation and adherence, including at least 12 sessions on different dates. The program may start earlier if the last session is within two years before surgery."
+      }
+    ]
+  },
+  {
+    "id": "review-bariatric-short-program",
+    "label": "Ten sessions documented",
+    "service": "Bariatric surgery",
+    "scope": "Primary bariatric surgery · Preparatory program documentation",
+    "source": "https://www.aetna.com/cpb/medical/data/100_199/0157.html",
+    "policy": "AETNA-0157",
+    "revision": "Last reviewed 2026-07-21",
+    "phase": "needs documentation",
+    "items": [
+      {
+        "title": "Program adherence and at least 12 sessions on separate dates",
+        "status": "not_met",
+        "detail": "Verify documented participation and adherence, and confirm at least 12 separate session dates.",
+        "evidence": [
+          {
+            "note_id": "note-1",
+            "quote": "Program records verify adherence across 10 sessions on separate dates."
+          }
+        ],
+        "locator": "Policy › Medical Necessity › Primary procedure selection, program participation and timing",
+        "policy": "The bulletin asks for evidence of program participation and adherence, including at least 12 sessions on different dates. The program may start earlier if the last session is within two years before surgery."
+      },
+      {
+        "title": "Final program session within two years before surgery",
+        "status": "met",
+        "detail": "Documentation criterion met.",
+        "evidence": [
+          {
+            "note_id": "note-2",
+            "quote": "The final program session occurred within two years before the planned surgery."
+          }
+        ],
+        "locator": "Policy › Medical Necessity › Primary procedure selection, program participation and timing",
+        "policy": "The bulletin asks for evidence of program participation and adherence, including at least 12 sessions on different dates. The program may start earlier if the last session is within two years before surgery."
+      },
+      {
+        "title": "Nutrition, physical activity, and behavior change",
+        "status": "met",
+        "detail": "Documentation criterion met.",
+        "evidence": [
+          {
+            "note_id": "note-3",
+            "quote": "The program record documents nutrition, physical activity, and behavior change."
+          }
+        ],
+        "locator": "Policy › Medical Necessity › Primary procedure selection, program components",
+        "policy": "The intensive program covers nutrition, physical activity, and behavior change. It may use individual or group sessions and can be delivered in person or remotely."
+      }
+    ]
+  },
+  {
+    "id": "review-ready",
+    "label": "Complete chart",
+    "service": "Lumbar spine MRI",
+    "scope": "Persistent pain with radiculopathy",
+    "source": "https://www.aetna.com/cpb/medical/data/200_299/0236.html",
+    "policy": "AETNA-0236",
+    "revision": "Last reviewed 2026-04-09",
+    "phase": "pending review",
+    "items": [
+      {
+        "title": "Persistent pain with radicular symptoms",
+        "status": "met",
+        "detail": "Documentation criterion met.",
+        "evidence": [
+          {
+            "note_id": "note-1",
+            "quote": "Persistent low back pain with right L5 radicular symptoms."
+          }
+        ],
+        "locator": "Policy › Medical Necessity, persistent back or neck pain",
+        "policy": "For persistent pain with radiculopathy, the bulletin looks for objective motor or reflex changes in the affected nerve root distribution and lack of improvement after six weeks of conservative therapy."
+      },
+      {
+        "title": "Objective motor or reflex findings in the affected nerve root distribution",
+        "status": "met",
+        "detail": "Documentation criterion met.",
+        "evidence": [
+          {
+            "note_id": "note-1",
+            "quote": "Exam shows an objective motor deficit in the right L5 distribution."
+          }
+        ],
+        "locator": "Policy › Medical Necessity, persistent back or neck pain",
+        "policy": "For persistent pain with radiculopathy, the bulletin looks for objective motor or reflex changes in the affected nerve root distribution and lack of improvement after six weeks of conservative therapy."
+      },
+      {
+        "title": "At least six weeks of conservative treatment without improvement",
+        "status": "met",
+        "detail": "Documentation criterion met.",
+        "evidence": [
+          {
+            "note_id": "note-2",
+            "quote": "Completed 8 weeks of conservative treatment without improvement."
+          }
+        ],
+        "locator": "Policy › Medical Necessity, persistent back or neck pain",
+        "policy": "For persistent pain with radiculopathy, the bulletin looks for objective motor or reflex changes in the affected nerve root distribution and lack of improvement after six weeks of conservative therapy."
+      }
+    ]
+  },
+  {
+    "id": "review-incomplete",
+    "label": "Incomplete chart",
+    "service": "Lumbar spine MRI",
+    "scope": "Persistent pain with radiculopathy",
+    "source": "https://www.aetna.com/cpb/medical/data/200_299/0236.html",
+    "policy": "AETNA-0236",
+    "revision": "Last reviewed 2026-04-09",
+    "phase": "needs documentation",
+    "items": [
+      {
+        "title": "Objective motor or reflex findings in the affected nerve root distribution",
+        "status": "insufficient_evidence",
+        "detail": "Look for a documented objective motor or reflex change in the affected nerve root distribution.",
+        "evidence": [],
+        "locator": "Policy › Medical Necessity, persistent back or neck pain",
+        "policy": "For persistent pain with radiculopathy, the bulletin looks for objective motor or reflex changes in the affected nerve root distribution and lack of improvement after six weeks of conservative therapy."
+      },
+      {
+        "title": "At least six weeks of conservative treatment without improvement",
+        "status": "insufficient_evidence",
+        "detail": "Verify the duration of conservative treatment and whether symptoms improved.",
+        "evidence": [],
+        "locator": "Policy › Medical Necessity, persistent back or neck pain",
+        "policy": "For persistent pain with radiculopathy, the bulletin looks for objective motor or reflex changes in the affected nerve root distribution and lack of improvement after six weeks of conservative therapy."
+      },
+      {
+        "title": "Persistent pain with radicular symptoms",
+        "status": "met",
+        "detail": "Documentation criterion met.",
+        "evidence": [
+          {
+            "note_id": "note-1",
+            "quote": "Persistent low back pain with right L5 radicular symptoms."
+          }
+        ],
+        "locator": "Policy › Medical Necessity, persistent back or neck pain",
+        "policy": "For persistent pain with radiculopathy, the bulletin looks for objective motor or reflex changes in the affected nerve root distribution and lack of improvement after six weeks of conservative therapy."
+      }
+    ]
+  },
+  {
+    "id": "review-short-trial",
+    "label": "Short treatment history",
+    "service": "Lumbar spine MRI",
+    "scope": "Persistent pain with radiculopathy",
+    "source": "https://www.aetna.com/cpb/medical/data/200_299/0236.html",
+    "policy": "AETNA-0236",
+    "revision": "Last reviewed 2026-04-09",
+    "phase": "needs documentation",
+    "items": [
+      {
+        "title": "At least six weeks of conservative treatment without improvement",
+        "status": "not_met",
+        "detail": "Verify the duration of conservative treatment and whether symptoms improved.",
+        "evidence": [
+          {
+            "note_id": "note-2",
+            "quote": "Completed 3 weeks of conservative treatment without improvement."
+          }
+        ],
+        "locator": "Policy › Medical Necessity, persistent back or neck pain",
+        "policy": "For persistent pain with radiculopathy, the bulletin looks for objective motor or reflex changes in the affected nerve root distribution and lack of improvement after six weeks of conservative therapy."
+      },
+      {
+        "title": "Persistent pain with radicular symptoms",
+        "status": "met",
+        "detail": "Documentation criterion met.",
+        "evidence": [
+          {
+            "note_id": "note-1",
+            "quote": "Persistent low back pain with right L5 radicular symptoms."
+          }
+        ],
+        "locator": "Policy › Medical Necessity, persistent back or neck pain",
+        "policy": "For persistent pain with radiculopathy, the bulletin looks for objective motor or reflex changes in the affected nerve root distribution and lack of improvement after six weeks of conservative therapy."
+      },
+      {
+        "title": "Objective motor or reflex findings in the affected nerve root distribution",
+        "status": "met",
+        "detail": "Documentation criterion met.",
+        "evidence": [
+          {
+            "note_id": "note-1",
+            "quote": "Exam shows an objective motor deficit in the right L5 distribution."
+          }
+        ],
+        "locator": "Policy › Medical Necessity, persistent back or neck pain",
+        "policy": "For persistent pain with radiculopathy, the bulletin looks for objective motor or reflex changes in the affected nerve root distribution and lack of improvement after six weeks of conservative therapy."
+      }
+    ]
+  },
+  {
+    "id": "review-knee-ready",
+    "label": "Complete chart",
+    "service": "Total knee arthroplasty",
+    "scope": "Knee osteoarthritis · Joint disease documentation",
+    "source": "https://www.aetna.com/cpb/medical/data/600_699/0660.html",
+    "policy": "AETNA-0660",
+    "revision": "Last reviewed 2026-10-08",
+    "phase": "pending review",
+    "items": [
+      {
+        "title": "Knee osteoarthritis pain interferes with daily activities",
+        "status": "met",
+        "detail": "Documentation criterion met.",
+        "evidence": [
+          {
+            "note_id": "note-1",
+            "quote": "Knee osteoarthritis pain limits walking and stair climbing during daily activities."
+          }
+        ],
+        "locator": "Policy › Medical Necessity › Primary TKA › Advanced joint disease",
+        "policy": "The advanced joint disease pathway asks for pain and impaired daily activities, with an exam showing reduced motion, crepitus, effusion, or swelling. The record should also address other reasonable sources of pain."
+      },
+      {
+        "title": "Qualifying knee exam finding",
+        "status": "met",
+        "detail": "Documentation criterion met.",
+        "evidence": [
+          {
+            "note_id": "note-1",
+            "quote": "Knee exam documents reduced range of motion and crepitus."
+          }
+        ],
+        "locator": "Policy › Medical Necessity › Primary TKA › Advanced joint disease",
+        "policy": "The advanced joint disease pathway asks for pain and impaired daily activities, with an exam showing reduced motion, crepitus, effusion, or swelling. The record should also address other reasonable sources of pain."
+      },
+      {
+        "title": "Other reasonable sources of knee pain ruled out",
+        "status": "met",
+        "detail": "Documentation criterion met.",
+        "evidence": [
+          {
+            "note_id": "note-2",
+            "quote": "Other reasonable sources of knee pain were ruled out."
+          }
+        ],
+        "locator": "Policy › Medical Necessity › Primary TKA › Advanced joint disease",
+        "policy": "The advanced joint disease pathway asks for pain and impaired daily activities, with an exam showing reduced motion, crepitus, effusion, or swelling. The record should also address other reasonable sources of pain."
+      },
+      {
+        "title": "Kellgren-Lawrence grade 3 or 4 osteoarthritis on radiographs",
+        "status": "met",
+        "detail": "Documentation criterion met.",
+        "evidence": [
+          {
+            "note_id": "note-3",
+            "quote": "Knee radiographs document Kellgren-Lawrence grade 3 osteoarthritis."
+          }
+        ],
+        "locator": "Policy › Medical Necessity › Primary TKA › Advanced joint disease, radiographic criteria",
+        "policy": "The imaging alternatives include grade 3 or 4 osteoarthritis on the Kellgren–Lawrence scale, osteonecrosis of a femoral or tibial condyle, or joint-space narrowing consistent with rheumatoid arthritis."
+      }
+    ]
+  },
+  {
+    "id": "review-knee-missing-grade",
+    "label": "Missing radiographic grade",
+    "service": "Total knee arthroplasty",
+    "scope": "Knee osteoarthritis · Joint disease documentation",
+    "source": "https://www.aetna.com/cpb/medical/data/600_699/0660.html",
+    "policy": "AETNA-0660",
+    "revision": "Last reviewed 2026-10-08",
+    "phase": "needs documentation",
+    "items": [
+      {
+        "title": "Kellgren-Lawrence grade 3 or 4 osteoarthritis on radiographs",
+        "status": "insufficient_evidence",
+        "detail": "Verify whether the radiology report documents grade 3 or 4 osteoarthritis for this pathway.",
+        "evidence": [],
+        "locator": "Policy › Medical Necessity › Primary TKA › Advanced joint disease, radiographic criteria",
+        "policy": "The imaging alternatives include grade 3 or 4 osteoarthritis on the Kellgren–Lawrence scale, osteonecrosis of a femoral or tibial condyle, or joint-space narrowing consistent with rheumatoid arthritis."
+      },
+      {
+        "title": "Knee osteoarthritis pain interferes with daily activities",
+        "status": "met",
+        "detail": "Documentation criterion met.",
+        "evidence": [
+          {
+            "note_id": "note-1",
+            "quote": "Knee osteoarthritis pain limits walking and stair climbing during daily activities."
+          }
+        ],
+        "locator": "Policy › Medical Necessity › Primary TKA › Advanced joint disease",
+        "policy": "The advanced joint disease pathway asks for pain and impaired daily activities, with an exam showing reduced motion, crepitus, effusion, or swelling. The record should also address other reasonable sources of pain."
+      },
+      {
+        "title": "Qualifying knee exam finding",
+        "status": "met",
+        "detail": "Documentation criterion met.",
+        "evidence": [
+          {
+            "note_id": "note-1",
+            "quote": "Knee exam documents reduced range of motion and crepitus."
+          }
+        ],
+        "locator": "Policy › Medical Necessity › Primary TKA › Advanced joint disease",
+        "policy": "The advanced joint disease pathway asks for pain and impaired daily activities, with an exam showing reduced motion, crepitus, effusion, or swelling. The record should also address other reasonable sources of pain."
+      },
+      {
+        "title": "Other reasonable sources of knee pain ruled out",
+        "status": "met",
+        "detail": "Documentation criterion met.",
+        "evidence": [
+          {
+            "note_id": "note-2",
+            "quote": "Other reasonable sources of knee pain were ruled out."
+          }
+        ],
+        "locator": "Policy › Medical Necessity › Primary TKA › Advanced joint disease",
+        "policy": "The advanced joint disease pathway asks for pain and impaired daily activities, with an exam showing reduced motion, crepitus, effusion, or swelling. The record should also address other reasonable sources of pain."
+      }
+    ]
+  },
+  {
+    "id": "review-knee-grade-two",
+    "label": "Grade 2 documented",
+    "service": "Total knee arthroplasty",
+    "scope": "Knee osteoarthritis · Joint disease documentation",
+    "source": "https://www.aetna.com/cpb/medical/data/600_699/0660.html",
+    "policy": "AETNA-0660",
+    "revision": "Last reviewed 2026-10-08",
+    "phase": "needs documentation",
+    "items": [
+      {
+        "title": "Kellgren-Lawrence grade 3 or 4 osteoarthritis on radiographs",
+        "status": "not_met",
+        "detail": "Verify whether the radiology report documents grade 3 or 4 osteoarthritis for this pathway.",
+        "evidence": [
+          {
+            "note_id": "note-3",
+            "quote": "Knee radiographs document Kellgren-Lawrence grade 2 osteoarthritis."
+          }
+        ],
+        "locator": "Policy › Medical Necessity › Primary TKA › Advanced joint disease, radiographic criteria",
+        "policy": "The imaging alternatives include grade 3 or 4 osteoarthritis on the Kellgren–Lawrence scale, osteonecrosis of a femoral or tibial condyle, or joint-space narrowing consistent with rheumatoid arthritis."
+      },
+      {
+        "title": "Knee osteoarthritis pain interferes with daily activities",
+        "status": "met",
+        "detail": "Documentation criterion met.",
+        "evidence": [
+          {
+            "note_id": "note-1",
+            "quote": "Knee osteoarthritis pain limits walking and stair climbing during daily activities."
+          }
+        ],
+        "locator": "Policy › Medical Necessity › Primary TKA › Advanced joint disease",
+        "policy": "The advanced joint disease pathway asks for pain and impaired daily activities, with an exam showing reduced motion, crepitus, effusion, or swelling. The record should also address other reasonable sources of pain."
+      },
+      {
+        "title": "Qualifying knee exam finding",
+        "status": "met",
+        "detail": "Documentation criterion met.",
+        "evidence": [
+          {
+            "note_id": "note-1",
+            "quote": "Knee exam documents reduced range of motion and crepitus."
+          }
+        ],
+        "locator": "Policy › Medical Necessity › Primary TKA › Advanced joint disease",
+        "policy": "The advanced joint disease pathway asks for pain and impaired daily activities, with an exam showing reduced motion, crepitus, effusion, or swelling. The record should also address other reasonable sources of pain."
+      },
+      {
+        "title": "Other reasonable sources of knee pain ruled out",
+        "status": "met",
+        "detail": "Documentation criterion met.",
+        "evidence": [
+          {
+            "note_id": "note-2",
+            "quote": "Other reasonable sources of knee pain were ruled out."
+          }
+        ],
+        "locator": "Policy › Medical Necessity › Primary TKA › Advanced joint disease",
+        "policy": "The advanced joint disease pathway asks for pain and impaired daily activities, with an exam showing reduced motion, crepitus, effusion, or swelling. The record should also address other reasonable sources of pain."
+      }
+    ]
+  }
+]
